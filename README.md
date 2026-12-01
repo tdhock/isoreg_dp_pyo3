@@ -6,7 +6,7 @@ Adapted from [pyo3/rust-numpy/examples/simple](https://github.com/PyO3/rust-nump
 
 Running `nox` inside this directory creates a virtualenv,
 installs Python dependencies and the extension into it
-and executes the tests from `tests/test_exp.py`.
+and executes the tests from `tests/test_ext.py`.
 
 # Related work
 
