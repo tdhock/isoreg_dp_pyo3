@@ -18,6 +18,10 @@ pub fn isoreg_dp(data_vec: &[f64], cluster_size_vec: &mut [i32], cluster_mean_ve
     cluster_size_vec[n_clusters-1] = samples;
     cluster_mean_vec[n_clusters-1] = mean;
   }
+  for i in n_clusters..data_vec.len() {
+    cluster_size_vec[i] = 0;
+    cluster_mean_vec[i] = f64::INFINITY;
+  }
 }
 
 #[pyo3::pymodule]
